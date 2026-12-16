@@ -17,7 +17,7 @@ nav_order: 2
 ---
 
 ## Expanded Abstracts
-\[10\] **Rohatgi, A.**, Bakulin, A.,  Hassan, O. and Fomel, S., 2026, Rohatgi, A., Bakulin, A., Hassan, O. and Fomel, S., Quantifying offset-dependent seismic prestack data quality using data-driven metrics across different acquisition geometries, *Oral Presentation*.
+\[10\] **Rohatgi, A.**, Bakulin, A.,  Hassan, O. and Fomel, S., 2026, Quantifying offset-dependent seismic prestack data quality using data-driven metrics across different acquisition geometries, *Oral Presentation*.
 
 \[9\] **Rohatgi, A.**, Bakulin, A., and Fomel, S., 2026, Diagnosing seismic prestack processing efficiency and bandwidth
 through frequency-dependent phase stability, *Oral Presentation*.
